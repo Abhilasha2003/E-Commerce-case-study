@@ -20,6 +20,9 @@ It analyzes key business metrics, category-wise performance, and state-level sal
 - KPI cards for Sales, Quantity, Cost Price, Profit, and Delivery Days  
 - Bar charts for Category & Sub-category performance  
 - Geo-map showing state-wise sales distribution  
-- Interactive filters for **Order Year** and **Segment**  
+- Interactive filters for **Order Year** and **Segment**
+
+## 🚀 View Dashboard  
+[Click here to view the live dashboard](https://lookerstudio.google.com/s/nSJ8oIkqcQU)   
 
 
