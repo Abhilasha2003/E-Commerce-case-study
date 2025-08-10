@@ -1,28 +1,25 @@
-📊 E-Commerce Case Study Dashboard — Google Data Studio
-🔍 Project Overview
-This project analyzes e-commerce sales data to uncover insights into sales performance, profitability, and geographical trends. An interactive dashboard was built in Google Data Studio (Looker Studio) to present KPIs, category performance, and state-wise sales distribution.
 
-📌 Key Insights
-Total Sales: $241K | Profit: $18.7K | Orders: 5.8K
+# 📊 E-Commerce Case Study Dashboard — Google Data Studio  
 
-Top Sales Categories: Technology, Furniture, Office Supplies
+## 🔍 Overview  
+This project presents an **interactive E-Commerce sales dashboard** built using **Google Data Studio (Looker Studio)**.  
+It analyzes key business metrics, category-wise performance, and state-level sales distribution to uncover actionable insights.  
 
-Top Performing States: California, Texas, New York
+## 📌 Key Insights  
+- **Total Sales:** $241K | **Profit:** $18.7K | **Orders:** 5.8K  
+- **Top Sales Categories:** Technology, Furniture, Office Supplies  
+- **Top Performing States:** California, Texas, New York  
+- **Average Delivery Days:** 5.4  
+- Sub-category analysis to identify profit drivers and improvement areas  
 
-Delivery performance tracked with an average of 5.4 days
+## 🛠 Tools & Skills  
+- **Tool:** Google Data Studio (Looker Studio)  
+- **Skills:** Data Visualization, KPI Tracking, Category Analysis, Geo-Mapping  
 
-Sub-category analysis to identify profit drivers and loss areas
+## 📈 Dashboard Features  
+- KPI cards for Sales, Quantity, Cost Price, Profit, and Delivery Days  
+- Bar charts for Category & Sub-category performance  
+- Geo-map showing state-wise sales distribution  
+- Interactive filters for **Order Year** and **Segment**  
 
-🛠 Tools & Skills Used
-Tool: Google Data Studio (Looker Studio)
 
-Skills: Data visualization, KPI tracking, category analysis, geo-mapping
-
-📈 Dashboard Features
-KPI cards for Sales, Quantity, Cost Price, Profit, and Delivery Days
-
-Bar charts for category-wise and sub-category-wise performance
-
-Geo-map showing state-wise sales
-
-Interactive filters for Order Year and Segment
